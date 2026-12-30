@@ -60,7 +60,7 @@ Font: **JetBrains Mono** everywhere (single monospace font family).
 Background: `body::before` CSS mask using `/assets/background/topography.svg` — no HTML element needed.
 
 **Card hover:** `translateY(-6px)` + box-shadow + border turns accent. More exaggerated than typical.  
-**Button hover:** `translateY(-3px)` + accent fill + box-shadow.  
+**Button hover:** `translateY(-3px)` + accent fill, no shadow. Buttons use the outlined `.btn` look, except the "Play on itch.io" button on game pages, which is filled (`.btn.btn-primary`).  
 **Border radius:** cards 12px, buttons 6px, tags 6px, panels 12px.
 
 **Icons:** Devicons CDN (`devicon.min.css`) is loaded on the home page for tech stack icons. Use `<i class="devicon-*-plain">` pattern.
@@ -81,7 +81,7 @@ The `#hero > .container > h1` selector in `sections.css` centers this automatica
 **Section titles:** All lowercase (e.g. `<h2>overview</h2>`, not `Overview`).
 
 **Project pages** (`pages/projects/`, styled by `styles/pages/project-page.css`; use `tip-calculator.html` as the reference):
-- `section.project-hero`: two columns. Left has `h1` + cursor, `p.project-tagline` (CSS adds the `$ `), `.project-tags` (status badge + `.tech-tag`s), and `.project-actions` with 1-2 buttons (first is `.btn.btn-primary`). Right has `.project-hero-media` with the cover image; add `--icon` for square logos.
+- `section.project-hero`: two columns. Left has `h1` + cursor, `p.project-tagline` (CSS adds the `$ `), `.project-tags` (status badge + `.tech-tag`s), and `.project-actions` with 1-2 `.btn` buttons (on game pages, the play button is `.btn.btn-primary`). Right has `.project-hero-media` with the cover image; add `--icon` for square logos.
 - `section.project-stats` (optional): `.stat-row` of `.stat` tiles. Tiles are static (no hover) and a third of the width each. Live values use `data-stat="https://img.shields.io/....json"`.
 - `.container.project-layout`: `main.project-main` + `aside.project-sidebar`
   - Main sections each have a plain lowercase `h2`. Order: `#overview` (paragraphs, optional `<blockquote>`, `p.text-note` for muted notes), then `#features`, `#play`, `#how-to-play`, `#showcase`, and any write-up sections (`#how-it-works`, `#challenges`, `#takeaways`).

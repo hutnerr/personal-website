@@ -50,16 +50,11 @@
   gap: 12px;
 }
 
+/* filled play button on game pages; hover comes from .btn */
 .btn-primary {
   background: var(--accent);
   color: var(--bg);
   font-weight: 700;
-}
-
-.btn-primary:hover {
-  background: var(--text);
-  border-color: var(--text);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
 
 .project-hero-media {
